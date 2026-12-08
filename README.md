@@ -20,3 +20,4 @@ Selamat datang di profil GitHub saya! Saya adalah pelajar di **Sekolah Lentera H
 
 #### 🔗 Terhubung dengan Saya
 [![LinkedIn](https://shields.io)](https://linkedin.com)
+.
